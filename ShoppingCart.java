@@ -16,6 +16,6 @@ public class ShoppingCart {
 
         System.out.println("The item is "+item+" and quantity is "+quantity);
         System.out.print("The total price is "+currency+" "+ total);
-
+        sc.close();
     }
 }
